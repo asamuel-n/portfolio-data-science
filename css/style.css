@@ -1,0 +1,498 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #16213e,
+        #1d4ed8
+    );
+
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    height:80px;
+
+    padding:0 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(15,23,42,0.75);
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+    color:#60a5fa;
+}
+
+.nav-links{
+    display:flex;
+    gap:2rem;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#60a5fa;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+#home{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:6rem;
+
+    padding:120px 10%;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.typewriter{
+    min-height:55px;
+    font-size:2rem;
+    font-weight:600;
+    color:#60a5fa;
+    margin-bottom:20px;
+}
+
+.typewriter span{
+    border-right:3px solid #60a5fa;
+    padding-right:6px;
+    animation:cursor 0.8s infinite;
+}
+
+@keyframes cursor{
+    50%{
+        border-color:transparent;
+    }
+}
+
+.typewriter span::before{
+    content:"Analyse de données";
+    animation:words 12s infinite;
+}
+
+@keyframes words{
+
+    0%,33%{
+        content:"Analyse de données";
+    }
+
+    34%,66%{
+        content:"Machine Learning";
+    }
+
+    67%,100%{
+        content:"Développement Web";
+    }
+}
+
+.hero-content p{
+    color:#dbeafe;
+
+    max-width:600px;
+
+    line-height:1.9;
+}
+
+.hero-buttons{
+    margin-top:30px;
+
+    display:flex;
+    gap:15px;
+
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    background:#3b82f6;
+
+    color:white;
+
+    font-weight:500;
+
+    transition:0.35s ease;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.secondary{
+    background:transparent;
+    border:2px solid #60a5fa;
+}
+
+/* ========================= */
+/* PHOTO */
+/* ========================= */
+
+.hero-image{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+}
+
+.profile-placeholder{
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:8rem;
+    font-weight:700;
+
+    color:#60a5fa;
+
+    backdrop-filter:blur(25px);
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    box-shadow:
+    0 0 50px rgba(96,165,250,0.35);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* ========================= */
+/* SECTIONS */
+/* ========================= */
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+}
+
+/* ========================= */
+/* CARD GENERIQUE */
+/* ========================= */
+
+.card{
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    padding:30px;
+
+    transition:0.35s ease;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 15px 35px rgba(96,165,250,0.25);
+}
+
+/* ========================= */
+/* ABOUT */
+/* ========================= */
+
+.about-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.about-card p{
+    line-height:1.9;
+    color:#dbeafe;
+}
+
+/* ========================= */
+/* SKILLS */
+/* ========================= */
+
+.skills-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+}
+
+.card h3{
+    margin-bottom:25px;
+    color:#60a5fa;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card li{
+    margin:15px 0;
+}
+
+.card li i{
+    color:#60a5fa;
+    margin-right:10px;
+}
+
+/* ========================= */
+/* PROJECTS */
+/* ========================= */
+
+.projects-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.project-card{
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:0.35s ease;
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 15px 35px rgba(96,165,250,0.25);
+}
+
+.project-image{
+
+    height:180px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #60a5fa
+    );
+
+    font-size:1.5rem;
+    font-weight:600;
+}
+
+.project-card h3{
+    padding:20px 20px 10px;
+    color:#60a5fa;
+}
+
+.project-card p{
+    padding:0 20px 20px;
+    color:#dbeafe;
+    line-height:1.7;
+}
+
+/* ========================= */
+/* CONTACT */
+/* ========================= */
+
+.contact-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+}
+
+.contact-card p{
+    margin:20px 0;
+    font-size:1.1rem;
+}
+
+.contact-card i{
+    color:#60a5fa;
+    margin-right:10px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+
+    padding:40px;
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+footer a{
+
+    color:white;
+
+    font-size:2rem;
+
+    transition:0.3s;
+}
+
+footer a:hover{
+
+    color:#60a5fa;
+
+    transform:scale(1.15);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+    #home{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        gap:3rem;
+    }
+
+    .hero-content p{
+        margin:auto;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .profile-placeholder{
+
+        width:250px;
+        height:250px;
+
+        font-size:6rem;
+    }
+
+    .nav-links{
+        gap:1rem;
+    }
+}
+
+@media(max-width:600px){
+
+    .nav-links{
+        display:none;
+    }
+
+    section{
+        padding:80px 7%;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .typewriter{
+        font-size:1.5rem;
+    }
+}
